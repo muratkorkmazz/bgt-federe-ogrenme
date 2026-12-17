@@ -1,0 +1,12 @@
+{
+  "python": "3.12.16",
+  "os": "Windows-11-10.0.26200-SP0",
+  "cpu": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD",
+  "cores": 12,
+  "tls": "OpenSSL 3.5.10 1 Dec 2026",
+  "packages": {
+    "numpy": "2.5.5",
+    "flwr": "1.44.0",
+    "cryptography": "50.0.2"
+  }
+}

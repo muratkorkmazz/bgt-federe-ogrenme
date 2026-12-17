@@ -1,0 +1,346 @@
+{
+  "_aciklama": "Bilgisayar Güvenliği Temelleri dönem ödevi — Şifreli İletişim Kullanan Federe Öğrenme Tabanlı Saldırı Tespiti. ORTAK YAPILANDIRMA: tüm gruplar bu dosyadaki değerleri aynen kullanır; dosya değiştirilmez, ölçekleme parametreleri yeniden hesaplanmaz.",
+  "version": "1.0",
+  "dataset": {
+    "name": "CICIoT2023",
+    "source": "CICIoT2023 MERGED_CSV (63 dosya) — https://www.unb.ca/cic/datasets/iotdataset-2023.html",
+    "citation": "E. C. P. Neto, S. Dadkhah, R. Ferreira, A. Zohourian, R. Lu, A. A. Ghorbani, \"CICIoT2023: A Real-Time Dataset and Benchmark for Large-Scale Attacks in IoT Environment\", Sensors, 23(13):5941, 2023. doi:10.3390/s23135941",
+    "files": {
+      "train": "veri/train.csv",
+      "val": "veri/val.csv",
+      "test": "veri/test.csv"
+    },
+    "sha256": {
+      "train": "14106ded7dd4fd34a6968db4ce2b9b5412b6c0c14a477337deca861dcb08418a",
+      "val": "76a16076d10abaf846096cd3113c6a8093379efe5f1fe54b893a52b589fd239e",
+      "test": "d94e8fe5955a80be7d5e859c596c07c9949cbfb6fcce11262b87e3e71151ab08"
+    },
+    "id_column": "sample_id",
+    "label_column": "label",
+    "label_names": {
+      "0": "Normal (Benign)",
+      "1": "Saldırı (Attack)"
+    },
+    "positive_class": 1,
+    "non_feature_columns": [
+      "sample_id",
+      "attack_type",
+      "label"
+    ],
+    "attack_type_note": "attack_type, kaydın özgün CICIoT2023 etiketidir (BENIGN ya da saldırı türü). Yalnızca sonuç analizi içindir; modele girdi olarak verilmez.",
+    "counts": {
+      "train": {
+        "total": 40000,
+        "normal_0": 20000,
+        "attack_1": 20000
+      },
+      "val": {
+        "total": 5000,
+        "normal_0": 2500,
+        "attack_1": 2500
+      },
+      "test": {
+        "total": 5000,
+        "normal_0": 2500,
+        "attack_1": 2500
+      }
+    }
+  },
+  "split": {
+    "seed": 42,
+    "ratios": {
+      "train": 0.8,
+      "val": 0.1,
+      "test": 0.1
+    },
+    "stratified_by": "label",
+    "server_only": [
+      "val",
+      "test"
+    ],
+    "note": "Eğitim/doğrulama/test ayrımı önceden yapılmıştır ve tüm deneylerde, tüm tohumlarda aynen kullanılır. İstemcilere yalnızca train bölünür; val ve test koordinatör sunucuda kalır. Test kümesi model veya savunma seçimi için kullanılmaz."
+  },
+  "preprocessing": {
+    "method": "z-score standardization",
+    "formula": "x_scaled = (x - mean[feature]) / scale[feature]",
+    "fitted_on": "train (40.000 kayıt) — val/test ve istemci verileri aynı parametrelerle dönüştürülür",
+    "std_ddof": 0,
+    "features": [
+      "Header_Length",
+      "Protocol Type",
+      "Time_To_Live",
+      "Rate",
+      "fin_flag_number",
+      "syn_flag_number",
+      "rst_flag_number",
+      "psh_flag_number",
+      "ack_flag_number",
+      "ece_flag_number",
+      "cwr_flag_number",
+      "ack_count",
+      "syn_count",
+      "fin_count",
+      "rst_count",
+      "HTTP",
+      "HTTPS",
+      "DNS",
+      "Telnet",
+      "SMTP",
+      "SSH",
+      "IRC",
+      "TCP",
+      "UDP",
+      "DHCP",
+      "ARP",
+      "ICMP",
+      "IGMP",
+      "IPv",
+      "LLC",
+      "Tot sum",
+      "Min",
+      "Max",
+      "AVG",
+      "Std",
+      "Tot size",
+      "IAT",
+      "Number",
+      "Variance"
+    ],
+    "input_dim": 39,
+    "mean": {
+      "Header_Length": 20.219325969245173,
+      "Protocol Type": 8.102375,
+      "Time_To_Live": 89.83913486004273,
+      "Rate": 15249.794401715946,
+      "fin_flag_number": 0.0478795,
+      "syn_flag_number": 0.11110692170329671,
+      "rst_flag_number": 0.046600062500000004,
+      "psh_flag_number": 0.1282649206349206,
+      "ack_flag_number": 0.45752923767166037,
+      "ece_flag_number": 0.00021150000000000002,
+      "cwr_flag_number": 0.00011175000000000002,
+      "ack_count": 9.04865,
+      "syn_count": 10.3875,
+      "fin_count": 4.26395,
+      "rst_count": 4.514625,
+      "HTTP": 0.05514818750000001,
+      "HTTPS": 0.36380666865079364,
+      "DNS": 0.016149,
+      "Telnet": 6.524725274725274e-06,
+      "SMTP": 6.774725274725274e-06,
+      "SSH": 0.0017095247252747253,
+      "IRC": 3.127472527472528e-05,
+      "TCP": 0.686876721874957,
+      "UDP": 0.18817186706349207,
+      "DHCP": 0.0009707499999999999,
+      "ARP": 0.01344823901098901,
+      "ICMP": 0.0886365,
+      "IGMP": 0.00016200000000000003,
+      "IPv": 0.986551760989011,
+      "LLC": 0.986551760989011,
+      "Tot sum": 8737.211775,
+      "Min": 105.836,
+      "Max": 964.457075,
+      "AVG": 371.4382205509854,
+      "Std": 295.5473975148847,
+      "Tot size": 371.4382205509854,
+      "IAT": 0.004893846906441849,
+      "Number": 53.824575,
+      "Variance": 399889.0029474941
+    },
+    "scale": {
+      "Header_Length": 10.249045456103941,
+      "Protocol Type": 7.071816906522326,
+      "Time_To_Live": 44.01254538374044,
+      "Rate": 27756.447040436597,
+      "fin_flag_number": 0.2006378415946254,
+      "syn_flag_number": 0.30129598568511645,
+      "rst_flag_number": 0.20396445604870983,
+      "psh_flag_number": 0.22888552726815067,
+      "ack_flag_number": 0.4370637472102771,
+      "ece_flag_number": 0.005124477314809775,
+      "cwr_flag_number": 0.0033926408500606145,
+      "ack_count": 20.296856485118578,
+      "syn_count": 30.12823914121103,
+      "fin_count": 19.97965040728942,
+      "rst_count": 20.276675913703784,
+      "HTTP": 0.20746024033948007,
+      "HTTPS": 0.4120591449095265,
+      "DNS": 0.060864520034253126,
+      "Telnet": 0.0005435773974541292,
+      "SMTP": 0.0005458690888485692,
+      "SSH": 0.01691118104015025,
+      "IRC": 0.0018143982061890125,
+      "TCP": 0.40127515960723376,
+      "UDP": 0.3242242586647278,
+      "DHCP": 0.012541138083822376,
+      "ARP": 0.04596632866736535,
+      "ICMP": 0.27585245732943686,
+      "IGMP": 0.0040346940404447015,
+      "IPv": 0.04596632866736535,
+      "LLC": 0.04596632866736535,
+      "Tot sum": 13283.704698579999,
+      "Min": 225.74516784197175,
+      "Max": 1730.9458040786385,
+      "AVG": 560.0678780341829,
+      "Std": 559.0534310508011,
+      "Tot size": 560.0678780341829,
+      "IAT": 0.008608946052175097,
+      "Number": 44.97782732713281,
+      "Variance": 1597557.7874608147
+    },
+    "note": "Özellik sırası 'features' listesindeki sıradır. Örneklemde IPv ile LLC ve AVG ile Tot size sütunları aynı değerleri taşır; karşılaştırılabilirlik için 39 özelliğin tamamı girdi olarak kullanılır."
+  },
+  "model": {
+    "architecture": "MLP",
+    "layers": [
+      39,
+      64,
+      32,
+      1
+    ],
+    "hidden_activation": "ReLU",
+    "output": "tek logit",
+    "loss": "BCEWithLogitsLoss",
+    "decision_rule": "sigmoid(logit) >= 0.5 ise Saldırı (1), değilse Normal (0)"
+  },
+  "central_training": {
+    "experiment": "E1",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "epochs": 10,
+    "seed": 42
+  },
+  "federated": {
+    "framework": "Flower (flwr)",
+    "framework_version": "1.44.0",
+    "framework_version_note": "Bağımlılık kilidinde flwr==1.44.0 olarak sabitleyiniz.",
+    "num_servers": 1,
+    "num_clients": 4,
+    "client_ids": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "num_rounds": 10,
+    "local_epochs": 1,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "batch_size": 128,
+    "aggregation": "FedAvg",
+    "aggregation_weighting": "istemcinin yerel eğitim örneği sayısı (num_examples)",
+    "evaluation": "merkezi, sunucu tarafında val ve test ile"
+  },
+  "partitioning": {
+    "source": "yalnızca train (40.000 kayıt); val/test istemcilere dağıtılmaz",
+    "iid": {
+      "records_per_client": 10000,
+      "normal_per_client": 5000,
+      "attack_per_client": 5000
+    },
+    "non_iid": {
+      "normal_ratio": {
+        "1": 0.2,
+        "2": 0.4,
+        "3": 0.6,
+        "4": 0.8
+      },
+      "records_per_client": 10000,
+      "normal_counts": {
+        "1": 2000,
+        "2": 4000,
+        "3": 6000,
+        "4": 8000
+      },
+      "attack_counts": {
+        "1": 8000,
+        "2": 6000,
+        "3": 4000,
+        "4": 2000
+      },
+      "note": "Föydeki örnek oranlar; 40.000 eğitim kaydının tamamını kullanır. Farklı oran seçen grup bunu gerekçelendirir ve istemci başına kayıt/sınıf sayılarını tablo halinde raporlar."
+    }
+  },
+  "poisoning": {
+    "experiments": [
+      "E5",
+      "E6"
+    ],
+    "malicious_client_id": 1,
+    "type": "label flipping",
+    "direction": "Saldırı (1) -> Normal (0)",
+    "flip_rates": [
+      0.3,
+      0.6,
+      1.0
+    ],
+    "scope": "yalnızca 1 numaralı istemcinin yerel eğitim verisindeki Saldırı kayıtları; val ve test değiştirilmez"
+  },
+  "seeds": {
+    "default": 42,
+    "repeats_E3_E6": [
+      42,
+      43,
+      44
+    ],
+    "note": "Tohum; model başlangıç ağırlıklarını, istemci bölüştürmesini, karıştırmayı ve etiket değiştirilecek kayıtların seçimini belirler. Train/val/test ayrımı tohumdan bağımsız olarak sabittir. Aynı tohumda temiz, zehirlenmiş ve savunmalı koşular aynı istemci bölüştürmesini kullanır."
+  },
+  "experiments": {
+    "E1": {
+      "distribution": "merkezi",
+      "communication": "yerel eğitim",
+      "malicious_client": null,
+      "aggregation": null
+    },
+    "E2": {
+      "distribution": "IID",
+      "communication": "şifresiz (yalnızca izole laboratuvar)",
+      "malicious_client": null,
+      "aggregation": "FedAvg"
+    },
+    "E3": {
+      "distribution": "IID",
+      "communication": "TLS + istemci kimlik doğrulaması",
+      "malicious_client": null,
+      "aggregation": "FedAvg"
+    },
+    "E4": {
+      "distribution": "Non-IID",
+      "communication": "TLS + istemci kimlik doğrulaması",
+      "malicious_client": null,
+      "aggregation": "FedAvg"
+    },
+    "E5": {
+      "distribution": "IID",
+      "communication": "TLS + istemci kimlik doğrulaması",
+      "malicious_client": 1,
+      "flip_rates": [
+        0.3,
+        0.6,
+        1.0
+      ],
+      "aggregation": "FedAvg"
+    },
+    "E6": {
+      "distribution": "IID",
+      "communication": "TLS + istemci kimlik doğrulaması",
+      "malicious_client": 1,
+      "flip_rates": [
+        0.3,
+        0.6,
+        1.0
+      ],
+      "aggregation": "savunma yöntemi (ör. koordinat bazlı medyan, güncelleme normu sınırlama)"
+    }
+  },
+  "metrics": [
+    "Accuracy",
+    "Precision",
+    "Attack Recall",
+    "F1-score",
+    "FPR",
+    "karışıklık matrisi"
+  ]
+}

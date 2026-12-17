@@ -1,0 +1,78 @@
+﻿deney,yön,akış ofseti,içerik bayt,tür,çözümleme
+E2,up,0,65,auth,nonce / signature / decision
+E2,up,69,18708,local model,"n=10000, loss=0.164138"
+E2,up,18781,18708,local model,"n=10000, loss=0.056992"
+E2,up,37493,18708,local model,"n=10000, loss=0.052017"
+E2,up,56205,18708,local model,"n=10000, loss=0.050397"
+E2,up,74917,18708,local model,"n=10000, loss=0.048905"
+E2,up,93629,18708,local model,"n=10000, loss=0.048042"
+E2,up,112341,18708,local model,"n=10000, loss=0.046878"
+E2,up,131053,18708,local model,"n=10000, loss=0.046775"
+E2,up,149765,18708,local model,"n=10000, loss=0.046422"
+E2,up,168477,18708,local model,"n=10000, loss=0.045507"
+E2,down,0,41,auth,nonce / signature / decision
+E2,down,45,2,auth,nonce / signature / decision
+E2,down,51,18696,global model,first_weight=0.06900483
+E2,down,18751,18696,global model,first_weight=0.03048390
+E2,down,37451,18696,global model,first_weight=0.01253625
+E2,down,56151,18696,global model,first_weight=0.01316059
+E2,down,74851,18696,global model,first_weight=0.01712945
+E2,down,93551,18696,global model,first_weight=0.02012245
+E2,down,112251,18696,global model,first_weight=0.02520647
+E2,down,130951,18696,global model,first_weight=0.03579093
+E2,down,149651,18696,global model,first_weight=0.03939826
+E2,down,168351,18696,global model,first_weight=0.04243750
+E3,up,0,1464,Handshake ClientHello,legacy_record_version=0x0301
+E3,up,1469,1,ChangeCipherSpec,legacy_record_version=0x0303
+E3,up,1475,69,TLSCiphertext,legacy_record_version=0x0303
+E3,up,1549,86,TLSCiphertext,legacy_record_version=0x0303
+E3,up,1640,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,18046,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,20396,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,36802,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,39152,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,55558,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,57908,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,74314,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,76664,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,93070,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,95420,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,111826,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,114176,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,130582,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,132932,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,149338,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,151688,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,168094,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,up,170444,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,up,186850,2345,TLSCiphertext,legacy_record_version=0x0303
+E3,down,0,1210,Handshake ServerHello,legacy_record_version=0x0303
+E3,down,1215,1,ChangeCipherSpec,legacy_record_version=0x0303
+E3,down,1221,23,TLSCiphertext,legacy_record_version=0x0303
+E3,down,1249,388,TLSCiphertext,legacy_record_version=0x0303
+E3,down,1642,97,TLSCiphertext,legacy_record_version=0x0303
+E3,down,1744,69,TLSCiphertext,legacy_record_version=0x0303
+E3,down,1818,250,TLSCiphertext,legacy_record_version=0x0303
+E3,down,2073,250,TLSCiphertext,legacy_record_version=0x0303
+E3,down,2328,62,TLSCiphertext,legacy_record_version=0x0303
+E3,down,2395,23,TLSCiphertext,legacy_record_version=0x0303
+E3,down,2423,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,18829,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,21167,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,37573,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,39911,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,56317,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,58655,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,75061,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,77399,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,93805,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,96143,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,112549,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,114887,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,131293,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,133631,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,150037,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,152375,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,168781,2333,TLSCiphertext,legacy_record_version=0x0303
+E3,down,171119,16401,TLSCiphertext,legacy_record_version=0x0303
+E3,down,187525,2333,TLSCiphertext,legacy_record_version=0x0303

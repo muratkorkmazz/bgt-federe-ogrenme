@@ -1,0 +1,57 @@
+[
+  {
+    "test": "registered-1",
+    "identity": 1,
+    "server": "OK",
+    "tls": "TLSv1.3",
+    "client": "OK"
+  },
+  {
+    "test": "registered-2",
+    "identity": 2,
+    "server": "OK",
+    "tls": "TLSv1.3",
+    "client": "OK"
+  },
+  {
+    "test": "registered-3",
+    "identity": 3,
+    "server": "OK",
+    "tls": "TLSv1.3",
+    "client": "OK"
+  },
+  {
+    "test": "registered-4",
+    "identity": 4,
+    "server": "OK",
+    "tls": "TLSv1.3",
+    "client": "OK"
+  },
+  {
+    "test": "unknown",
+    "identity": 5,
+    "client": "DENIED_UNREGISTERED",
+    "server": "DENIED_UNREGISTERED",
+    "tls": "TLSv1.3"
+  },
+  {
+    "test": "wrong-key",
+    "identity": 1,
+    "server": "DENIED_SIGNATURE",
+    "tls": "TLSv1.3",
+    "client": "DENIED_SIGNATURE"
+  },
+  {
+    "test": "revoked",
+    "identity": 4,
+    "server": "DENIED_UNREGISTERED",
+    "tls": "TLSv1.3",
+    "client": "DENIED_UNREGISTERED"
+  },
+  {
+    "test": "wrong-ca",
+    "identity": 1,
+    "server": "[SSL: TLSV1_ALERT_UNKNOWN_CA] tlsv1 alert unknown ca (_ssl.c:1011)",
+    "client": "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+  }
+]

@@ -1,0 +1,10 @@
+/.deps/
+*.zip
+/*.docx
+/rapor-kontrol.png
+__pycache__/
+.venv/
+*.key
+*.pem
+/Teslim/canli_demo/
+/Teslim/yeni_sonuclar/
