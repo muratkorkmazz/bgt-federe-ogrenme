@@ -1,0 +1,6 @@
+# Ortak veri paketinin SHA-256 değerleri her işletim sisteminde korunmalıdır.
+FL_TLS_Ortak_Veri_v1/** -text
+*.bin binary
+*.npz binary
+*.pcapng binary
+*.pdf binary
